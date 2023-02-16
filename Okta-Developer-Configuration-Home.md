@@ -74,3 +74,14 @@ This will allow you to generate your own Okta developer instance that looks like
 ![image](https://user-images.githubusercontent.com/5075006/219478913-8f6df3f6-d3ef-4c4d-a7dc-1fcd74a24cbe.png)
 
 ## Login to the your Application and generate the JWT. 
+Use Chrome browser. 
+1. Enable Developer Tools to inspect the HTTPS request.
+
+2. Go to your Okta developer instance and you will be prompted to login.
+`https://YOUR_CUSTOM_ID.oktapreview.com`
+
+3. Login with the test user that you created, then you have to examine the network log to get the JWT that Okta generated.  This is the JWT that you will include in the REST request to Apigee.
+
+**Note: You may need to inspect/decode the Okta JWT and then update the Apigee Authorization policy to include the Audience and Issuer.**
+
+
