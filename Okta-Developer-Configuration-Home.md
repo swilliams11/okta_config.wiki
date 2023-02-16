@@ -39,7 +39,7 @@ This will allow you to generate your own Okta developer instance that looks like
 
 ![image](https://user-images.githubusercontent.com/5075006/219472126-624139e2-2960-4b74-97c4-c26a3b777242.png)
 
-5. Now you should see the assigned application to the user you just created.
+5. Now you should see the assigned application to the user you just created. Make sure to Activate the user.
 
 ![image](https://user-images.githubusercontent.com/5075006/219473177-e6aa7695-e40d-43db-af07-5126933cfd98.png)
 
@@ -47,3 +47,30 @@ This will allow you to generate your own Okta developer instance that looks like
 
 
 
+## Configure API
+1. On the left side of the screen select Security > API.
+
+![image](https://user-images.githubusercontent.com/5075006/219474216-f72b4be4-6222-4d1b-937e-3549eb1f980f.png)
+
+
+2. Then click Add Authorization Server.
+
+![image](https://user-images.githubusercontent.com/5075006/219474378-a9d94e61-5a48-4217-bf27-ef86aa150538.png)
+
+3. Create the Authorization Server. You can update the Audience later.
+
+![image](https://user-images.githubusercontent.com/5075006/219474812-1dbddb05-e8be-4804-88c7-2dbd62c05a30.png)
+
+4. Now that the Authorization server is created, you can generate a sample JWT. You may have to update the Audience and Issuer here.
+
+![image](https://user-images.githubusercontent.com/5075006/219475526-55baadfb-3b50-4c1a-a4d3-f16a3448fea0.png)
+
+5. Click on the Token Preview tab and enter the following information, then click Preview Token. You should see the JWT.  This is what the JWT will include when you generate one by logging into the application. 
+* Enter the name of the Application you created.
+* Enter Authorization Code for the Grant Type
+* Enter the user you created earlier
+* Enter `openid` in the Scopes
+
+![image](https://user-images.githubusercontent.com/5075006/219478913-8f6df3f6-d3ef-4c4d-a7dc-1fcd74a24cbe.png)
+
+## Login to the your Application and generate the JWT. 
