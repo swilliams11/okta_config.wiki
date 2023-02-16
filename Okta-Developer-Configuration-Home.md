@@ -7,4 +7,4 @@ This will allow you to generate your own Okta developer instance that looks like
 `YOUR_CUSTOM_ID.oktapreview.com`
 2. Next, you login to your Okta instance using the username and password that you created when you registered.
 
-## Configure
+## Configure Okta
