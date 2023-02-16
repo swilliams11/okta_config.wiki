@@ -35,11 +35,15 @@ This will allow you to generate your own Okta developer instance that looks like
 
 ![image](https://user-images.githubusercontent.com/5075006/219471922-57024f96-a105-4a33-94e1-d2da84fcaaa7.png)
 
-4. Assign the user to the Application that you created earlier.
+4. Assign the user to the Application that you created earlier.  
 
 ![image](https://user-images.githubusercontent.com/5075006/219472126-624139e2-2960-4b74-97c4-c26a3b777242.png)
 
+5. Now you should see the assigned application to the user you just created.
 
+![image](https://user-images.githubusercontent.com/5075006/219473177-e6aa7695-e40d-43db-af07-5126933cfd98.png)
+
+**NOTE**: As an alternative, you could create a group and assign the user to the Group and then assign that Group to the Application you created earlier. 
 
 
 
